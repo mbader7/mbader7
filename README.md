@@ -1,38 +1,43 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="780" alt="Hey, I’m Malek Bader. An illustration of a developer at a laptop.">
+  <img src="./assets/profile-header.svg" width="820" alt="Malek Bader — Web development and IT support">
 </p>
 
 <p align="center">
-  <strong>Web development · Hands-on IT support</strong>
-  <br>
-  <a href="#about-me">About me</a> · <a href="#skills">Skills</a> · <a href="#projects">Projects</a> · <a href="https://github.com/mbader7?tab=repositories">Repositories</a>
+  <a href="#featured-project">Featured project</a> ·
+  <a href="#selected-work">Selected work</a> ·
+  <a href="#technical-toolkit">Technical toolkit</a> ·
+  <a href="https://github.com/mbader7?tab=repositories">Repositories</a>
 </p>
 
-<h2 align="center" id="about-me">🚀 About me</h2>
+I build full-stack web applications and work hands-on with PCs and laptops. My software work covers customer-facing features, backend testing, and backup recovery. In IT support, I troubleshoot Windows, service laptops, and build custom PCs.
 
-<p align="center">
-  I build web applications and work hands-on with PCs and laptops.
-  <br>
-  My work spans marketplace features, backend testing, Windows troubleshooting, and custom PC builds.
+## Featured project
+
+### Souqi · Marketplace for Lebanon
+
+I’m building a classifieds marketplace where individuals and shops can publish listings. Buyers can filter by location, message sellers, and make offers.
+
+| Area | What I built |
+| --- | --- |
+| Marketplace | Photo listings, search and location filters, saved searches, and seller listing management |
+| Buyer and seller tools | Private messaging, offers, reviews, and shop profiles |
+| Platform operations | Email verification for posting, listing moderation, automated tests, and encrypted backups with a tested restore process |
+
+**Stack** · Node.js, Express, SQLite, JavaScript
+
+## Selected work
+
+| Project | What I worked on | Technologies |
+| --- | --- | --- |
+| Autonomous model car | Designed the vision workflow for lane following and road-sign recognition. | Python, OpenCV, ESP32-CAM |
+| Hotel booking system | Built an object-oriented Java application for managing room inventory, customers, and reservations. | Java |
+
+## Technical toolkit
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,nodejs,express,sqlite,py,java,git&amp;perline=7" alt="JavaScript, Node.js, Express, SQLite, Python, Java, and Git">
 </p>
 
-<h2 align="center" id="skills">Skills</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,sqlite,py,java,git,github,vscode&amp;perline=6" alt="HTML, CSS, JavaScript, Node.js, Express, SQLite, Python, Java, Git, GitHub, and VS Code">
-</p>
-<p align="center"><sub>Windows troubleshooting · Laptop servicing · SSD and RAM upgrades · Custom PC builds</sub></p>
-
-<h2 align="center" id="projects">Projects</h2>
-
-<div align="center">
-
-| Project | What I built | Stack |
-| :--- | :--- | :--- |
-| **Souqi** | A classifieds marketplace for Lebanon with listings, saved searches, buyer–seller messaging, and offers. | Node.js · Express · SQLite |
-| **Autonomous Model Car** | A vision system for lane following and road-sign recognition. | Python · OpenCV · ESP32-CAM |
-| **Hotel Booking System** | An object-oriented application for managing rooms, customers, and reservations. | Java |
-
-</div>
-
-<p align="center"><a href="https://github.com/mbader7?tab=repositories">Browse my public repositories →</a></p>
+- **Web development** · JavaScript, HTML, CSS, Node.js, Express, SQLite
+- **Programming and tooling** · Python, OpenCV, Java, Git
+- **IT support** · Windows troubleshooting, laptop servicing, SSD and RAM upgrades, custom PC builds
