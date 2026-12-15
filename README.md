@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="820" alt="Malek Bader — Web development and IT support">
+  <img src="https://raw.githubusercontent.com/mbader7/mbader7/eb741e0fd0830160ef4390ec6d2e9ada35450bc3/assets/profile-header.svg" width="820" alt="Malek Bader — Web development and IT support">
 </p>
 
 <p align="center">
