@@ -1,34 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="272" viewBox="0 0 780 272" role="img" aria-labelledby="title description">
-  <title id="title">Hey, I’m Malek Bader</title>
-  <desc id="description">An illustrated developer at a laptop, above an animated greeting.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="182" viewBox="0 0 820 182" role="img" aria-labelledby="title">
+  <title id="title">Malek Bader — Web development and IT support</title>
   <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#161430"/>
-      <stop offset="1" stop-color="#10243a"/>
+    <linearGradient id="panel" x2="820" y2="182" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101a2c"/>
+      <stop offset="1" stop-color="#122b34"/>
     </linearGradient>
-    <clipPath id="greeting">
-      <rect x="177" y="192" width="426" height="60">
-        <animate attributeName="width" from="0" to="426" dur="1.8s" fill="freeze" />
-      </rect>
-    </clipPath>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#81a8b5" opacity=".2"/>
+    </pattern>
   </defs>
-  <rect x="1" y="1" width="778" height="270" rx="22" fill="#0d1424" stroke="#314567"/>
-  <path d="M47 140h136l19-19h48m280 51h73l24-24h108M66 76h86l16 16h54m337-27h80l22 22h62" fill="none" stroke="#263959" stroke-width="2"/>
-  <g fill="#5475a3"><circle cx="47" cy="140" r="4"/><circle cx="735" cy="148" r="4"/><circle cx="66" cy="76" r="4"/><circle cx="723" cy="87" r="4"/></g>
-  <rect x="282" y="22" width="216" height="158" rx="20" fill="url(#background)" stroke="#394b73"/>
-  <g fill="none" stroke-linecap="round" stroke-width="3">
-    <path d="m312 52-9 8 9 8m14-16 9 8-9 8m-7-19-5 22" stroke="#87dcff"/>
-    <path d="M453 53h25m-33 10h33m-22 10h14m-167 24h22m-22 11h13" stroke="#6558aa"/>
-  </g>
-  <path d="M326 161c7-35 26-50 53-50h18c23 0 43 18 50 50z" fill="#594cc4"/>
-  <path d="m365 116 22 23 22-23-10 32h-22z" fill="#3c3590"/>
-  <rect x="379" y="100" width="18" height="22" rx="7" fill="#bf765c"/>
-  <path d="M361 72c0-16 11-26 28-26 17 0 28 12 28 28v14c0 18-12 29-28 29s-28-11-28-29z" fill="#e9a184"/>
-  <path d="M360 83c-9-13-6-33 7-39 8-14 35-14 46 0 12 5 14 24 5 38l-6-16c-13 3-26-1-36-8-2 9-8 17-16 25z" fill="#251e40"/>
-  <g fill="#222039"><circle cx="380" cy="82" r="2.5"/><circle cx="401" cy="82" r="2.5"/></g>
-  <path d="M386 96q5 5 10 0m-24-21q7-4 12-1m13 0q6-3 11 1" fill="none" stroke="#713d43" stroke-width="2" stroke-linecap="round"/>
-  <path d="M373 164h93l13-41a6 6 0 0 0-6-8h-80a6 6 0 0 0-6 4z" fill="#a7c8f1" stroke="#d7e9ff" stroke-width="2"/>
-  <path d="m422 136-6 5 6 5m10-10 6 5-6 5" fill="none" stroke="#35508c" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M307 165h164" stroke="#788db6" stroke-width="3" stroke-linecap="round"/>
-  <text x="390" y="234" text-anchor="middle" fill="#9bdefd" font-family="system-ui,Segoe UI,sans-serif" font-size="37" font-weight="700" clip-path="url(#greeting)">Hey, I’m Malek Bader</text>
+  <rect x="1" y="1" width="818" height="180" rx="19" fill="url(#panel)" stroke="#496171"/>
+  <path d="M522 2h278q18 0 18 18v142q0 18-18 18H522z" fill="url(#grid)"/>
+  <rect x="42" y="40" width="36" height="3" rx="1.5" fill="#63d8bf"/>
+  <text x="42" y="99" fill="#f1f5fa" font-family="system-ui,Segoe UI,sans-serif" font-size="48" font-weight="700">Malek Bader</text>
+  <text x="43" y="134" fill="#bdcedb" font-family="system-ui,Segoe UI,sans-serif" font-size="21">Web development and IT support</text>
+  <rect x="635" y="42" width="139" height="98" rx="13" fill="#132337" stroke="#527486"/>
+  <path d="M635 65h139" stroke="#527486"/>
+  <g fill="#72a3ad"><circle cx="650" cy="54" r="2"/><circle cx="660" cy="54" r="2"/><circle cx="670" cy="54" r="2"/></g>
+  <path d="m665 92 12 10-12 10m22 0h43" fill="none" stroke="#63d8bf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
